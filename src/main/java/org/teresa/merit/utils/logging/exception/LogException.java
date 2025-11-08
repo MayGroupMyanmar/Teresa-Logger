@@ -3,15 +3,11 @@ package org.teresa.merit.utils.logging.exception;
 import java.io.Serializable;
 
 /**
- * @author Soe Min Htut
- */
-/**
- * @author Teresa's Daddy, Mr. Soe Min Htut
- */
-/**
- * @author Teresa's Daddy, Mr. Soe Min Htut
- */
-/**
+ * LogException is a customized Exceptional class
+ *
+ * <p>This class would be used by TeresaLogger class.
+ *
+ * @since 1.0
  * @author Teresa's Daddy, Mr. Soe Min Htut
  */
 public class LogException extends RuntimeException implements Serializable {
